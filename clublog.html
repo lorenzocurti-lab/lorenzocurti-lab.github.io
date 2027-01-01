@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="it" dir="ltr">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClubLog - IK2FWY</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Roboto:wght@400;500;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <div class="header-content">
+          <div class="callsign-badge">
+            <span class="call">IK2FWY</span>
+            <span class="subtitle">Italy</span>
+          </div>
+          <nav>
+            <ul class="nav-links">
+              <li><a href="#about" class="active">About</a></li>
+              <li><a href="#station">Stazione</a></li>
+              <li><a href="#contact">Contatto</a></li>
+              <li><a href="clublog.html" class="active">ClubLog</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main class="site-main">
+      <!-- ClubLog Section -->
+      <section class="clublog-section">
+        <div class="container">
+          <div class="clublog-content">
+            <h2 class="section-title">ClubLog IK2FWY</h2>
+            <p class="clublog-desc">Tabella QS recenti dal logger ClubLog</p>
+            <div class="clublog-table-wrapper">
+              <table style="border:1px solid var(--border-color);font-family:'Space Grotesk',sans-serif;font-size:0.75rem;border-collapse:collapse;background:var(--bg-card);color:var(--fg-primary);min-width:600px;">
+                <thead>
+                  <tr style="background:var(--bg-secondary);color:var(--fg-secondary);">
+                    <th style="padding:12px;border:1px solid var(--border-color);text-align:left;width:120px;">Worked</th>
+                    <th style="padding:12px;border:1px solid var(--border-color);text-align:center;width:80px;">Confirmed</th>
+                    <th style="padding:12px;border:1px solid var(--border-color);text-align:center;width:80px;">Log Search</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr style="height:30px;">
+                    <td style="padding:8px 10px;border:1px solid var(--border-color);text-align:center;">
+                      <a href="https://clublog.org/dxccchart.php?call=IK2FWY" target="_blank" style="color:var(--accent-blue);text-decoration:none;font-weight:bold;">IK2FWY</a>
+                    </td>
+                    <td style="padding:8px 10px;border:1px solid var(--border-color);text-align:center;">
+                      <a href="https://clublog.org/dxccchart.php?call=IK2FWY" target="_blank" style="color:#e21b1b;font-weight:bold;">273</a>
+                    </td>
+                    <td style="padding:8px 10px;border:1px solid var(--border-color);text-align:center;">
+                      <form method="post" action="https://clublog.org/l.php?iframe=1" style="display:inline;">
+                        <input type="hidden" name="log" value="IK2FWY">
+                        <input type="text" size="10" name="call" value="IK2FWY" style="padding:4px;font-size:0.8rem;">
+                        <input type="submit" value="Go" style="padding:4px 8px;font-size:0.8rem;">
+                      </form>
+                    </td>
+                  </tr>
+                  <tr style="height:20px;border-bottom:1px solid var(--border-color);font-weight:bold;background:var(--bg-secondary);">
+                    <td style="padding:8px 5px;border:1px solid var(--border-color);">DX Call</td>
+                    <td style="padding:8px 5px;border:1px solid var(--border-color);">Date</td>
+                    <td style="padding:8px 5px;border:1px solid var(--border-color);">Band</td>
+                    <td style="padding:8px 5px;border:1px solid var(--border-color);">Mode</td>
+                    <td style="padding:8px 5px;border:1px solid var(--border-color);width:210px;">Entity</td>
+                  </tr>
+                  <tr style="height:20px;">
+                    <td style="padding:5px 5px;border-right:1px solid var(--border-color);">6W/IK2HKT</td>
+                    <td style="padding:5px 5px;border-right:1px solid var(--border-color);">2026-11-05</td>
+                    <td style="padding:5px 5px;border-right:1px solid var(--border-color);">17M</td>
+                    <td style="padding:5px 5px;border-right:1px solid var(--border-color);">FT8</td>
+                    <td style="padding:5px 5px;">SENEGAL</td>
+                  </tr>
+                  <tr style="height:20px;">
+                    <td style="padding:5px 5px;border-right:1px solid var(--border-color);">6W/I2YSB</td>
+                    <td style="padding:5px 5px;border-right:1px solid var(--border-color);">2026-11-05</td>
+                    <td style="padding:5px 5px;border-right:1px solid var(--border-color);">17M</td>
+                    <td style="padding:5px 5px;border-right:1px solid var(--border-color);">CW</td>
+                    <td style="padding:5px 5px;">SENEGAL</td>
+                  </tr>
+                  <tr style="height:20px;">
+                    <td style="padding:5px 5px;border-right:1px solid var(--border-color);">6W/I2YSB</td>
+                    <td style="padding:5px 5px;border-right:1px solid var(--border-color);">2026-11-05</td>
+                    <td style="padding:5px 5px;border-right:1px solid var(--border-color);">15M</td>
+                    <td style="padding:5px 5px;border-right:1px solid var(--border-color);">SSB</td>
+                    <td style="padding:5px 5px;">SENEGAL</td>
+                  </tr>
+                  <tr style="height:20px;">
+                    <td style="padding:5px 5px;border-right:1px solid var(--border-color);">6W/YSB</td>
+                    <td style="padding:5px 5px;border-right:1px solid var(--border-color);">2026-11-05</td>
+                    <td style="padding:5px 5px;border-right:1px solid var(--border-color);">20M</td>
+                    <td style="padding:5px 5px;border-right:1px solid var(--border-color);">SSB</td>
+                    <td style="padding:5px 5px;">SENEGAL</td>
+                  </tr>
+                  <tr style="height:20px;">
+                    <td style="padding:5px 5px;border-right:1px solid var(--border-color);">6W/IK2YSB</td>
+                    <td style="padding:5px 5px;border-right:1px solid var(--border-color);">2026-11-02</td>
+                    <td style="padding:5px 5px;border-right:1px solid var(--border-color);">10M</td>
+                    <td style="padding:5px 5px;border-right:1px solid var(--border-color);">CW</td>
+                    <td style="padding:5px 5px;">SENEGAL</td>
+                  </tr>
+                  <tr style="height:20px;">
+                    <td style="padding:5px 5px;border-right:1px solid var(--border-color);">CN8NS</td>
+                    <td style="padding:5px 5px;border-right:1px solid var(--border-color);">2026-10-30</td>
+                    <td style="padding:5px 5px;border-right:1px solid var(--border-color);">20M</td>
+                    <td style="padding:5px 5px;border-right:1px solid var(--border-color);">FT8</td>
+                    <td style="padding:5px 5px;">MOROCCO</td>
+                  </tr>
+                  <tr style="height:20px;">
+                    <td style="padding:5px 5px;border-right:1px solid var(--border-color);">6W/IK2HKT</td>
+                    <td style="padding:5px 5px;border-right:1px solid var(--border-color);">2026-10-29</td>
+                    <td style="padding:5px 5px;border-right:1px solid var(--border-color);">15M</td>
+                    <td style="padding:5px 5px;border-right:1px solid var(--border-color);">FT8</td>
+                    <td style="padding:5px 5px;">SENEGAL</td>
+                  </tr>
+                  <tr style="height:20px;">
+                    <td style="padding:5px 5px;border-right:1px solid var(--border-color);">6W/IK2HKT</td>
+                    <td style="padding:5px 5px;border-right:1px solid var(--border-color);">2026-10-28</td>
+                    <td style="padding:5px 5px;border-right:1px solid var(--border-color);">30M</td>
+                    <td style="padding:5px 5px;border-right:1px solid var(--border-color);">FT8</td>
+                    <td style="padding:5px 5px;">SENEGAL</td>
+                  </tr>
+                  <tr style="height:20px;">
+                    <td style="padding:5px 5px;border-right:1px solid var(--border-color);">6W/IK2HKT</td>
+                    <td style="padding:5px 5px;border-right:1px solid var(--border-color);">2026-10-28</td>
+                    <td style="padding:5px 5px;border-right:1px solid var(--border-color);">20M</td>
+                    <td style="padding:5px 5px;border-right:1px solid var(--border-color);">FT8</td>
+                    <td style="padding:5px 5px;">SENEGAL</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-info">
+            <p class="callsign-footer">IK2FWY</p>
+            <p class="footer-text">Stazione radioamatoriale personale</p>
+          </div>
+          <div class="footer-links">
+            <a href="#about">About</a>
+            <a href="#station">Stazione</a>
+            <a href="#contact">Contatto</a>
+            <a href="clublog.html">ClubLog</a>
+          </div>
+          <p class="footer-small">Creato con passione da Lorenzo - IK2FWY</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="scripts.js"></script>
+  </body>
+</html>
