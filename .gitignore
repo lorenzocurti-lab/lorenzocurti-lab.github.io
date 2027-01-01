@@ -1,0 +1,18 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+#
+# Exclude catchy editor backup files:
+*~
+#
+# Exclude .env files:
+.env
+#
+# exclude Visual Studio cache files:
+[Dd]ebug$/ gunzip .gz$ zip NoteTrail\
+#*ignore *.pyc
+#
+# Exclude Windows thumbnail cache files:
+Thumbs.db
+# Exclude settings files
+.settings/
+# Exclude OS files
+Desktop.ini
